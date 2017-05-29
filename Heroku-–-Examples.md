@@ -1,10 +1,10 @@
 This page includes same examples you can test with "Postman".
 
 Link to the Authorization-Server:
-https://jularo.herokuapp.com/shareit
+https://jularo.herokuapp.com
 
 Link to the Resource-Server:
-https://soft-arch-lab4-shareit-oauth.herokuapp.com/shareit
+https://soft-arch-lab4-shareit-oauth.herokuapp.com
 
 #### 1. Display form for user input:
 HTTP-Verb: GET<br />
